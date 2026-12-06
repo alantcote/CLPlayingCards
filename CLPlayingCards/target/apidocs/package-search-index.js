@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"m":"playingcards","l":"io.github.alantcote.playingcards"},{"m":"playingcards","l":"io.github.alantcote.playingcards.decks"},{"m":"playingcards","l":"io.github.alantcote.playingcards.demo"},{"m":"playingcards","l":"io.github.alantcote.playingcards.javafx"}];updateSearchResults();
